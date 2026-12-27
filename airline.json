@@ -3,7 +3,7 @@
   "color": "white",
   "bgcolor": "#FF6B00",
   "aircrafts": {
-    "a320": {
+    "Airbus A320neo": {
       "name": "Airbus A320neo",
       "liveries": [
         {
