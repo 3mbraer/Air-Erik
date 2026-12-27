@@ -3,8 +3,8 @@
   "color": "white",
   "bgcolor": "#FF6B00",
   "aircrafts": {
-    "Airbus A320neo": {
-      "name": "Airbus A320neo",
+    "a320": {
+      "name": "Airbus a320neo",
       "liveries": [
         {
           "name": "Air Erik (D-ERIK)",
