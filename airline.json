@@ -3,8 +3,8 @@
   "color": "white",
   "bgcolor": "#FF6B00",
   "aircrafts": {
-    "airbus a320-214 (Easyjet)_427352_2871": {
-      "name": "Airbus a320neo",
+    "a320": {
+      "name": "Airbus A320neo",
       "liveries": [
         {
           "name": "Air Erik (D-ERIK)",
