@@ -3,19 +3,21 @@
   "color": "white",
   "bgcolor": "#FF6B00",
   "aircrafts": {
-    "33": {
-      "name": "Airbus A320neo",
+    "airbus a320-214 (Easyjet)_427352_2871": {
+      "name": "Airbus a320neo",
       "liveries": [
         {
           "name": "Air Erik (D-ERIK)",
           "texture": [
-            "https://raw.githubusercontent.com/3mbraer/Air-Erik-A320neo-livery/refs/heads/main/Air%20Erik%20A320neo.png"
-          ],
-          "credits": "3mbraer"
+            "https://githubusercontent.com"
+          ]
         }
       ],
       "labels": [
         "Texture"
+      ],
+      "defshader": [
+        ""
       ]
     }
   }
