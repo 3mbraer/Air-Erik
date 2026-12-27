@@ -4,12 +4,29 @@
   "bgcolor": "#FF6B00",
   "aircrafts": {
     "a320": {
-      "name": "Airbus a320neo",
+      "name": "Airbus A320neo",
       "liveries": [
         {
           "name": "Air Erik (D-ERIK)",
           "texture": [
-            "https://raw.githubusercontent.com/3mbraer/Air-Erik-A320neo-livery/main/Air%20Erik%20A320neo.png"
+            "https://raw.githubusercontent.com/3mbraer/Air-Erik-A320neo-livery/refs/heads/main/Air%20Erik%20A320neo.png"
+          ]
+        }
+      ],
+      "labels": [
+        "Texture"
+      ],
+      "defshader": [
+        ""
+      ]
+    },
+    "cessna_172": {
+      "name": "Cessna 172 Skyhawk",
+      "liveries": [
+        {
+          "name": "Air Erik Aviation Training",
+          "texture": [
+            "https://raw.githubusercontent.com/3mbraer/Air-Erik-A320neo-livery/4e1a1c54320e509c6915a1dad7598a789bb02fbc/Air%20erik%20aviation%20trainging%20cessna%20a72.png"
           ]
         }
       ],
