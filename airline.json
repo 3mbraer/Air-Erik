@@ -9,31 +9,7 @@
         {
           "name": "Air Erik (D-ERIK)",
           "texture": [
-            "{
-  "name": "Air Erik",
-  "color": "white",
-  "bgcolor": "#FF6B00",
-  "aircrafts": {
-    "a320": {
-      "name": "Airbus A320neo",
-      "liveries": [
-        {
-          "name": "Air Erik (D-ERIK)",
-          "texture": [
             "Air Erik A320neo.png"
-          ]
-        }
-      ],
-      "labels": [
-        "Texture"
-      ],
-      "defshader": [
-        ""
-      ]
-    }
-  }
-}
-"
           ]
         }
       ],
