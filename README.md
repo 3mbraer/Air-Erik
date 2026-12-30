@@ -23,19 +23,27 @@ To fly for Air Erik and see our official fleet liveries in-game, you need:
 
 ## 📞 2. Contact & Flight Logging
 
-* **In-Game Contact:** You can contact me directly in the **GeoFS Chat** under the username **`3MBRAER`**.
+* **In-Game Contact:** You can contact me directly in **GeoFS** under the username **`3MBRAER`**.
 * **Flight Logs:** After completing a flight for Air Erik, please log your flight in this repository under the **[Issues](../../issues)** tab (create a new issue labeled **Flight Log** with your departure, arrival, aircraft, and flight time).
 
 ---
 
-## 🛩️ 3. Current Fleet
+## 🛩️ 3. Routes
+
+* **EDDN - EGLL** 
+* **EDDN - LEPA**
+* **EDDN - EDDF** 
+
+---
+
+## 🛩️ 4. Current Fleet
 
 * **Cessna 172 Skyhawk** – *Air Erik Aviation Training* (Flight School & VFR Training)
 * **Airbus A320neo (`D-ERIK`)** – *Air Erik Mainline* (Short- & Medium-Haul European Routes)
 
 ---
 
-## 📈 4. Career Progression & Future Expansion Plans
+## 📈 5. Career Progression & Future Expansion Plans
 
 Air Erik follows a realistic career and fleet-growth system starting from our main hub in **Nuremberg (`EDDN`)**:
 
