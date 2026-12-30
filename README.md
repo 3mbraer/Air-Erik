@@ -8,7 +8,7 @@ Welcome to **Air Erik**, a realistic Virtual Airline based in **Nuremberg (`EDDN
 
 To fly for Air Erik and see our official fleet liveries in-game, you need:
 1. **GeoFS 4.0** (required because our Airbus A320neo livery is built for the new default GeoFS 4.0 A320neo)
-2. The **[GeoFS LiverySelector](https://github.com)** add-on installed
+2. The **[GeoFS LiverySelector](https://github.com/kolos26/GEOFS-LiverySelector)** add-on installed
 
 ### Installation Steps:
 1. Open **GeoFS 4.0** and press **`L`** on your keyboard to open the LiverySelector.
