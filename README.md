@@ -28,7 +28,7 @@ To fly for Air Erik and see our official fleet liveries in-game, you need:
 
 ---
 
-## 🛩️ 3. Routes
+## 📍 3. Routes
 
 * **EDDN - EGLL** 
 * **EDDN - LEPA**
