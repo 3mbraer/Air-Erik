@@ -24,7 +24,7 @@ To fly for Air Erik and see our official fleet liveries in-game, you need:
 ## 📞 2. Contact & Flight Logging
 
 * **In-Game Contact:** You can contact me directly in **GeoFS** under the username **`3MBRAER`**.
-* **Flight Logs:** After completing a flight for Air Erik, please log your flight in this repository under the **[Issues](https://github.com)** tab (create a new issue labeled **`Flight Log`** with your departure, arrival, aircraft, and flight time).
+* **Flight Logs:** After completing a flight for Air Erik, please log your flight in this repository under the **[Issues](https://github.com/3mbraer/Air-Erik/issues)** tab (create a new issue labeled **`Flight Log`** with your departure, arrival, aircraft, and flight time).
 
 ---
 
