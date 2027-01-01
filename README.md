@@ -54,7 +54,7 @@ Air Erik follows a realistic career and fleet-growth system starting from our ma
 | **0. Flight School** | **Cessna 172 Skyhawk** (*Aviation Training*) | Starting License | Traffic patterns at `EDDN` & regional VFR training (`EDQH`, `EDNR`, `EDQD`) |
 | **1. Airline Launch** | **1× Airbus A320neo** (`D-ERIK`) | **3 Training Flights** on C172 | First scheduled European routes from `EDDN` (`EDDF`, `EGLL`, `LEPA`, `LIRF`, `LOWW`) |
 | **2. European Growth** | **2nd & 3rd Airbus A320neo** | **5 Completed Flights** on A320neo | Expanding European network (`LPPT`, `LGAV`, `ENGM`, `LTFM`) |
-| **3. 2nd Hub & Medium-Haul** | **4th & 5th Airbus A320neo** + **2nd Hub** (`EDDF`) | **12 Flights** + **3× A320neo** in fleet | Eastern Germany hub expansion & longer routes (`GCTS`, `HEGN`, `BIKF`) |
+| **3. 2nd Hub & Medium-Haul** | **4th & 5th Airbus A320neo** + **2nd Hub** (`EDDF`) | **12 Flights** + **3× A320neo** in fleet | Western Germany hub expansion & longer routes (`GCTS`, `HEGN`, `BIKF`) |
 | **4. Long-Haul Entry** | **Airbus A330-900neo** (or Boeing 787-9) | **25 Flights** + **5× A320neo** in fleet | First intercontinental routes from `EDDM` (`KJFK`, `CYYZ`, `VTBS`) |
 | **5. Flagship Fleet** | **Airbus A350-900** (or Boeing 777-300ER) | **40 Flights** + **8× A320neo & 2× A330neo** | Ultra-long-haul routes (`EDDM–RJTT`, `EDDM–WSSS`, `EDDM–YSSY`) |
 | **6. Heavy Class** | **Airbus A380-800** (or Boeing 747-8) | **60 Flights** + **12+ Total Aircraft** | Global megahubs & flagship trunk routes |
